@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "occurdata: checking and summarising occurrence data for toxic elements in food"
+type: software
+authors:
+  - family-names: Mumtaz
+    given-names: Bushra
+    affiliation: "Institute of Food Science and Technology, Bangladesh Council of Scientific and Industrial Research"
+version: 0.1.0
+license: MIT
+keywords:
+  - food safety
+  - occurrence data
+  - toxic elements
+  - lead
+  - cadmium
+  - arsenic
+  - non-detects
+  - open data

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "occurdata"
+version = "0.1.0"
+description = "Check and summarise occurrence data for toxic elements in food: format checks, non-detect handling, share above an action level."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Bushra Mumtaz" }]
+keywords = ["food safety", "occurrence data", "toxic elements", "lead", "cadmium", "arsenic", "non-detects", "open data"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.scripts]
+occurdata = "occurdata.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
