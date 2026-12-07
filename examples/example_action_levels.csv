@@ -1,0 +1,7 @@
+# Example only. Take the levels from the current FDA documents before use.
+# The value for As is a made-up figure, to show the format.
+analyte,category,level_ppb
+Pb,*,10
+Pb,dry fruit powder,20
+Cd,*,10
+As,*,10

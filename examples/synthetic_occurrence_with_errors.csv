@@ -1,0 +1,67 @@
+# SYNTHETIC data made by `occurdata synth`. Not real measurements.
+sample_id,category,state,collection_date,analyte,result_ppb,lod_ppb,detected,method,lab_id
+S0001,fruit puree,CA,2026-02-12,Pb,21.34,1.0,yes,ICP-MS,LAB1
+S0001,fruit puree,CA,2026-02-12,Cd,3.51,0.5,yes,ICP-MS,LAB1
+S0001,fruit puree,CA,2026-02-12,As,7.28,2.0,yes,ICP-MS,LAB1
+S0002,fruit pouch,WA,2026-07-26,Pb,18.33,1.0,yes,ICP-MS,LAB1
+S0002,fruit pouch,WA,2026-07-26,Cd,2.85,0.5,yes,ICP-MS,LAB1
+S0002,fruit pouch,WA,2026-07-26,As,5.91,2.0,yes,ICP-MS,LAB1
+S0003,dry fruit powder,WA,2026-09-06,Pb,10.17,1.0,yes,ICP-MS,LAB1
+S0003,dry fruit powder,WA,2026-09-06,Cd,2.42,0.5,yes,ICP-MS,LAB1
+S0003,dry fruit powder,WA,2026-09-06,As,4.58,2.0,yes,ICP-MS,LAB1
+S0004,fruit pouch,IL,2026-07-24,Pb,6.14,1.0,yes,ICP-MS,LAB1
+S0004,fruit pouch,IL,2026-07-24,Cd,1.91,0.5,yes,ICP-MS,LAB1
+S0004,fruit pouch,IL,2026-07-24,As,,2.0,no,ICP-MS,LAB1
+S0005,dry fruit powder,NY,2026-07-23,Pb,26.17,1.0,yes,ICP-MS,LAB1
+S0005,dry fruit powder,NY,2026-07-23,Cd,4.21,0.5,yes,ICP-MS,LAB1
+S0005,dry fruit powder,NY,2026-07-23,As,14.31,2.0,yes,ICP-MS,LAB1
+S0006,apple juice,IL,2026-08-12,Pb,9.28,1.0,yes,ICP-MS,LAB1
+S0006,apple juice,IL,2026-08-12,Cd,3.92,0.5,yes,ICP-MS,LAB1
+S0006,apple juice,IL,2026-08-12,As,2.12,2.0,yes,ICP-MS,LAB1
+S0007,fruit pouch,OH,2026-08-10,Pb,,1.0,no,ICP-MS,LAB1
+S0007,fruit pouch,OH,2026-08-10,Cd,10.29,0.5,yes,ICP-MS,LAB1
+S0007,fruit pouch,OH,2026-08-10,As,6.59,2.0,yes,ICP-MS,LAB1
+S0008,dry fruit powder,OH,2026-04-16,Pb,11.89,1.0,yes,ICP-MS,LAB1
+S0008,dry fruit powder,OH,2026-04-16,Cd,8.85,0.5,yes,ICP-MS,LAB1
+S0008,dry fruit powder,OH,2026-04-16,As,87.56,2.0,yes,ICP-MS,LAB1
+S0009,fruit pouch,CA,2026-01-19,Pb,5.53,1.0,yes,ICP-MS,LAB1
+S0009,fruit pouch,CA,2026-01-19,Cd,0.90,0.5,yes,ICP-MS,LAB1
+S0009,fruit pouch,CA,2026-01-19,As,13.20,2.0,yes,ICP-MS,LAB1
+S0010,fruit pouch,TX,2026-07-23,Pb,6.12,1.0,yes,ICP-MS,LAB1
+S0010,fruit pouch,TX,2026-07-23,Cd,2.40,0.5,yes,ICP-MS,LAB1
+S0010,fruit pouch,TX,2026-07-23,As,17.95,2.0,yes,ICP-MS,LAB1
+S0011,fruit pouch,NY,2026-03-17,Pb,6.47,1.0,yes,ICP-MS,LAB1
+S0011,fruit pouch,NY,2026-03-17,Cd,1.71,0.5,yes,ICP-MS,LAB1
+S0011,fruit pouch,NY,2026-03-17,As,9.76,2.0,yes,ICP-MS,LAB1
+S0012,apple juice,IL,2026-01-10,Pb,1.78,1.0,yes,ICP-MS,LAB1
+S0012,apple juice,IL,2026-01-10,Cd,3.65,0.5,yes,ICP-MS,LAB1
+S0012,apple juice,IL,2026-01-10,As,,2.0,no,ICP-MS,LAB1
+S0013,apple juice,CA,2026-01-15,Pb,2.84,1.0,yes,ICP-MS,LAB1
+S0013,apple juice,CA,2026-01-15,Cd,1.94,0.5,yes,ICP-MS,LAB1
+S0013,apple juice,CA,2026-01-15,As,9.62,2.0,yes,ICP-MS,LAB1
+S0014,apple juice,WA,2026-01-23,Pb,2.77,1.0,yes,ICP-MS,LAB1
+S0014,apple juice,WA,2026-01-23,Cd,3.06,0.5,yes,ICP-MS,LAB1
+S0014,apple juice,WA,2026-01-23,As,3.57,2.0,yes,ICP-MS,LAB1
+S0015,fruit pouch,GA,2026-05-22,Pb,3.11,1.0,yes,ICP-MS,LAB1
+S0015,fruit pouch,GA,2026-05-22,Cd,2.73,0.5,yes,ICP-MS,LAB1
+S0015,fruit pouch,GA,2026-05-22,As,10.09,2.0,yes,ICP-MS,LAB1
+S0016,fruit puree,TX,2026-03-25,Pb,1.77,1.0,yes,ICP-MS,LAB1
+S0016,fruit puree,TX,2026-03-25,Cd,2.55,0.5,yes,ICP-MS,LAB1
+S0016,fruit puree,TX,2026-03-25,As,2.11,2.0,yes,ICP-MS,LAB1
+S0017,fruit pouch,IA,2026-07-14,Pb,4.17,1.0,yes,ICP-MS,LAB1
+S0017,fruit pouch,IA,2026-07-14,Cd,0.97,0.5,yes,ICP-MS,LAB1
+S0017,fruit pouch,IA,2026-07-14,As,6.71,2.0,yes,ICP-MS,LAB1
+S0018,fruit puree,IL,2026-06-01,Pb,4.38,1.0,yes,ICP-MS,LAB1
+S0018,fruit puree,IL,2026-06-01,Cd,3.05,0.5,yes,ICP-MS,LAB1
+S0018,fruit puree,IL,2026-06-01,As,15.77,2.0,yes,ICP-MS,LAB1
+S0019,fruit puree,WA,2026-02-04,Pb,,1.0,no,ICP-MS,LAB1
+S0019,fruit puree,WA,2026-02-04,Cd,2.11,0.5,yes,ICP-MS,LAB1
+S0019,fruit puree,WA,2026-02-04,As,4.67,2.0,yes,ICP-MS,LAB1
+S0020,fruit puree,TX,2026-05-01,Pb,,1.0,no,ICP-MS,LAB1
+S0020,fruit puree,TX,2026-05-01,Cd,1.76,0.5,yes,ICP-MS,LAB1
+S0020,fruit puree,TX,2026-05-01,As,9.17,2.0,yes,ICP-MS,LAB1
+S9001,fruit puree,TX,2026-13-40,Pb,4.2,1.0,yes,ICP-MS,LAB1
+S9002,fruit puree,ZZ,2026-05-02,Pb,abc,1.0,yes,ICP-MS,LAB1
+S9003,fruit puree,TX,2026-05-02,Zn,4.2,1.0,yes,ICP-MS,LAB1
+S9004,fruit puree,TX,2026-05-02,Pb,6.0,1.0,no,ICP-MS,LAB1
+S0001,fruit puree,TX,2026-05-02,Pb,3.0,1.0,yes,ICP-MS,LAB1
